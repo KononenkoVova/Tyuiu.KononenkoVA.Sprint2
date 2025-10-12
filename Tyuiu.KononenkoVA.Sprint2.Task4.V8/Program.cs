@@ -1,6 +1,6 @@
 ﻿using Tyuiu.KononenkoVA.Sprint2.Task4.V8.Lib;
 
-namespace Tyuiu.KononenkoVA.Sprint2.Task3.V27
+namespace Tyuiu.KononenkoVA.Sprint2.Task4.V8
 {
     class Program
     {
