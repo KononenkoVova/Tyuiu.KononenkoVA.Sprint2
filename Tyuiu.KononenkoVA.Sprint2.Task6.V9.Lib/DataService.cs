@@ -2,9 +2,9 @@
 
 namespace Tyuiu.KononenkoVA.Sprint2.Task6.V9.Lib
 {
-    public class DataService : ISprint2Task5V8
+    public class DataService : ISprint2Task6V9
     {
-        public string FindDateOfPreviousDay(int m, int n)
+        public string FindDateOfNextDay(int m, int n)
         {
             int day, mon;
             switch (m)
@@ -53,5 +53,6 @@ namespace Tyuiu.KononenkoVA.Sprint2.Task6.V9.Lib
 
             return dayStr + "." + monthStr;
         }
+
     }
 }

@@ -22,7 +22,7 @@ namespace Tyuiu.KononenkoVA.Sprint2.Task6.V9
             int m = Convert.ToInt32(Console.ReadLine());
             Console.WriteLine("***************************************************************************");
             Console.WriteLine("* РЕЗУЛЬТАТ:                                                              *");
-            string z = ds.FindDateOfPreviousDay(m, n);
+            string z = ds.FindDateOfNextDay(m, n);
             Console.WriteLine("Следующий день - " + z);
 
             Console.WriteLine("***************************************************************************");
