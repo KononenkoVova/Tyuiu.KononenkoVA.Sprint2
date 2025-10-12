@@ -6,8 +6,7 @@ namespace Tyuiu.KononenkoVA.Sprint2.Task5.V8.Lib
     {
         public string FindDateOfPreviousDay(int m, int n)
         {
-            int day = n;
-            int res;
+            int day, mon;
             switch (m)
             {
                 case 1:  
@@ -17,19 +16,19 @@ namespace Tyuiu.KononenkoVA.Sprint2.Task5.V8.Lib
                 case 8:  
                 case 10: 
                 case 12: 
-                    res = 31;
+                    day = 31;
                     break;
                 case 4:  
                 case 6:  
                 case 9:  
                 case 11: 
-                    res = 30;
+                    day = 30;
                     break;
                 case 2:  
-                    res = 28;
+                    day = 28;
                     break;
                 default:
-                    res = 0; 
+                    day = 0; 
                     break;
 
             }
@@ -41,14 +40,15 @@ namespace Tyuiu.KononenkoVA.Sprint2.Task5.V8.Lib
 
             if (n > 1)
             {
-                day -= 1;
+                day = n - 1;
+                mon = m;
             }
             else
             {
-                res -= 1;
+                mon = m - 1;
             }
 
-                return day + "." + res;
+            return day + "." + mon;
         }
     }
 }
