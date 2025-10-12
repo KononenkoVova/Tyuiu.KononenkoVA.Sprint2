@@ -51,7 +51,7 @@ namespace Tyuiu.KononenkoVA.Sprint2.Task5.V8.Lib
             string dayStr = day < 10 ? "0" + day : day.ToString();
             string monthStr = mon < 10 ? "0" + mon : mon.ToString();
 
-            return day + "." + mon;
+            return dayStr + "." + monthStr;
         }
     }
 }
